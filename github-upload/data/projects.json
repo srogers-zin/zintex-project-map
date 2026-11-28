@@ -376154,5 +376154,29 @@
     "photoCount": 2,
     "createdAt": "2026-11-20T02:42:40.000Z",
     "optedOut": false
+  },
+  {
+    "id": "119361699",
+    "companycamProjectId": "119361699",
+    "address": "6713 Shiva Kamini Wy, Austin, TX, 78754",
+    "lat": 30.3542559,
+    "lng": -97.60781,
+    "locationId": "dfw",
+    "tags": [],
+    "photoCount": 1,
+    "createdAt": "2026-11-19T23:16:13.000Z",
+    "optedOut": false
+  },
+  {
+    "id": "117119758",
+    "companycamProjectId": "117119758",
+    "address": "1213 Newton Conehatta Rd, Lawrence, Mississippi, 39336",
+    "lat": 32.3329486,
+    "lng": -89.1958288,
+    "locationId": "tyler",
+    "tags": [],
+    "photoCount": 1,
+    "createdAt": "2026-10-20T01:14:29.000Z",
+    "optedOut": false
   }
 ]
