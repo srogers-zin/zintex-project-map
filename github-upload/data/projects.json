@@ -376238,5 +376238,83 @@
     "photoCount": 1,
     "createdAt": "2026-07-23T00:09:08.000Z",
     "optedOut": false
+  },
+  {
+    "id": "119254312",
+    "companycamProjectId": "119254312",
+    "address": "2930 Little Italy Rd, Torbert, LA, 70762",
+    "lat": 30.56085689999999,
+    "lng": -91.4811599,
+    "locationId": "tyler",
+    "tags": [],
+    "photoCount": 0,
+    "createdAt": "2026-11-18T19:19:19.000Z",
+    "optedOut": false,
+    "highVolumeUntagged": true
+  },
+  {
+    "id": "119481028",
+    "companycamProjectId": "119481028",
+    "address": "1611 St John St, Wichita Falls, Texas, 76302",
+    "lat": 33.8610206,
+    "lng": -98.50610739999999,
+    "locationId": "wichita-falls",
+    "tags": [],
+    "photoCount": 0,
+    "createdAt": "2026-11-23T01:39:15.000Z",
+    "optedOut": false,
+    "highVolumeUntagged": true
+  },
+  {
+    "id": "117216004",
+    "companycamProjectId": "117216004",
+    "address": "211 Parks Rd, Jackson, MS, 39212",
+    "lat": 32.2394501,
+    "lng": -90.3273573,
+    "locationId": "tyler",
+    "tags": [],
+    "photoCount": 0,
+    "createdAt": "2026-10-21T01:27:04.000Z",
+    "optedOut": false,
+    "highVolumeUntagged": true
+  },
+  {
+    "id": "119747029",
+    "companycamProjectId": "119747029",
+    "address": "5720 Adams St, Little Rock, Arkansas, 72206",
+    "lat": 34.6179962,
+    "lng": -92.2211841,
+    "locationId": "tyler",
+    "tags": [],
+    "photoCount": 0,
+    "createdAt": "2026-11-28T01:45:44.000Z",
+    "optedOut": false,
+    "highVolumeUntagged": true
+  },
+  {
+    "id": "119739406",
+    "companycamProjectId": "119739406",
+    "address": "5402 Lake Trail Ct, San Angelo, TX, 76904",
+    "lat": 31.4043807,
+    "lng": -100.4708264,
+    "locationId": "san-angelo",
+    "tags": [],
+    "photoCount": 0,
+    "createdAt": "2026-11-27T19:51:39.000Z",
+    "optedOut": false,
+    "highVolumeUntagged": true
+  },
+  {
+    "id": "119649723",
+    "companycamProjectId": "119649723",
+    "address": "14617 Ash St, Harlingen, Texas, 78552",
+    "lat": 26.185202,
+    "lng": -97.78779139999999,
+    "locationId": "san-angelo",
+    "tags": [],
+    "photoCount": 0,
+    "createdAt": "2026-11-25T01:56:17.000Z",
+    "optedOut": false,
+    "highVolumeUntagged": true
   }
 ]
