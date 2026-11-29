@@ -352091,7 +352091,7 @@
     "lng": -93.1678092,
     "locationId": "tyler",
     "tags": [],
-    "photoCount": 1,
+    "photoCount": 2,
     "createdAt": "2026-10-27T00:53:03.000Z",
     "optedOut": false,
     "highVolumeUntagged": true
@@ -373710,7 +373710,7 @@
     "lng": -99.02477689999999,
     "locationId": "abilene",
     "tags": [],
-    "photoCount": 0,
+    "photoCount": 1,
     "createdAt": "2026-11-17T03:47:45.000Z",
     "optedOut": false,
     "highVolumeUntagged": true
@@ -375659,7 +375659,7 @@
     "lng": -98.54484049999999,
     "locationId": "amarillo",
     "tags": [],
-    "photoCount": 0,
+    "photoCount": 1,
     "createdAt": "2026-10-27T01:58:44.000Z",
     "optedOut": false,
     "highVolumeUntagged": true
@@ -376138,7 +376138,7 @@
     "lng": -92.39771239999999,
     "locationId": "tyler",
     "tags": [],
-    "photoCount": 0,
+    "photoCount": 1,
     "createdAt": "2026-11-02T01:54:23.000Z",
     "optedOut": false,
     "highVolumeUntagged": true
@@ -376201,6 +376201,42 @@
     "tags": [],
     "photoCount": 1,
     "createdAt": "2026-11-04T03:07:46.000Z",
+    "optedOut": false
+  },
+  {
+    "id": "119560441",
+    "companycamProjectId": "119560441",
+    "address": "4106 Juniper Ln, Carrollton, TX, 75010",
+    "lat": 33.0242764,
+    "lng": -96.9099724,
+    "locationId": "dfw",
+    "tags": [],
+    "photoCount": 1,
+    "createdAt": "2026-11-23T22:36:21.000Z",
+    "optedOut": false
+  },
+  {
+    "id": "119441309",
+    "companycamProjectId": "119441309",
+    "address": "7784 Wood Lane Cove, Olive Branch, Mississippi, 38654",
+    "lat": 34.8878378,
+    "lng": -89.8514459,
+    "locationId": "tyler",
+    "tags": [],
+    "photoCount": 1,
+    "createdAt": "2026-11-21T01:45:18.000Z",
+    "optedOut": false
+  },
+  {
+    "id": "110493956",
+    "companycamProjectId": "110493956",
+    "address": "8608 Old Oak Dr, Irving, TX, 75063",
+    "lat": 32.92271843725037,
+    "lng": -96.94816622883081,
+    "locationId": "dfw",
+    "tags": [],
+    "photoCount": 1,
+    "createdAt": "2026-07-23T00:09:08.000Z",
     "optedOut": false
   }
 ]
