@@ -374034,7 +374034,7 @@
     "lng": -91.9033012245293,
     "locationId": "tyler",
     "tags": [],
-    "photoCount": 0,
+    "photoCount": 1,
     "createdAt": "2026-10-28T01:14:03.000Z",
     "optedOut": false,
     "highVolumeUntagged": true
@@ -376351,7 +376351,7 @@
     "lng": -93.4711272,
     "locationId": "tyler",
     "tags": [],
-    "photoCount": 0,
+    "photoCount": 1,
     "createdAt": "2026-11-13T21:49:47.000Z",
     "optedOut": false,
     "highVolumeUntagged": true
@@ -376364,7 +376364,7 @@
     "lng": -89.8406373,
     "locationId": "tyler",
     "tags": [],
-    "photoCount": 0,
+    "photoCount": 1,
     "createdAt": "2026-11-24T07:28:17.000Z",
     "optedOut": false,
     "highVolumeUntagged": true
@@ -376433,5 +376433,17 @@
     "createdAt": "2025-12-06T03:14:56.000Z",
     "optedOut": false,
     "highVolumeUntagged": true
+  },
+  {
+    "id": "117985051",
+    "companycamProjectId": "117985051",
+    "address": "6654 LA-952, Jackson, LA, 70748",
+    "lat": 30.9247478,
+    "lng": -91.13742620000001,
+    "locationId": "tyler",
+    "tags": [],
+    "photoCount": 1,
+    "createdAt": "2026-10-31T17:56:44.000Z",
+    "optedOut": false
   }
 ]
