@@ -351597,7 +351597,7 @@
     "lng": -91.59237859999999,
     "locationId": "tyler",
     "tags": [],
-    "photoCount": 0,
+    "photoCount": 1,
     "createdAt": "2026-10-28T00:34:23.000Z",
     "optedOut": false,
     "highVolumeUntagged": true
@@ -361490,7 +361490,7 @@
     "lng": -83.78104619999999,
     "locationId": "tyler",
     "tags": [],
-    "photoCount": 0,
+    "photoCount": 1,
     "createdAt": "2026-06-27T00:02:06.000Z",
     "optedOut": false,
     "highVolumeUntagged": true
@@ -374125,7 +374125,7 @@
     "lng": -93.1862104,
     "locationId": "tyler",
     "tags": [],
-    "photoCount": 0,
+    "photoCount": 1,
     "createdAt": "2026-11-03T01:15:10.000Z",
     "optedOut": false,
     "highVolumeUntagged": true
@@ -375247,7 +375247,7 @@
     "lng": -88.7764943,
     "locationId": "tyler",
     "tags": [],
-    "photoCount": 0,
+    "photoCount": 1,
     "createdAt": "2026-10-10T05:30:09.000Z",
     "optedOut": false,
     "highVolumeUntagged": true
@@ -375260,7 +375260,7 @@
     "lng": -89.7797289,
     "locationId": "tyler",
     "tags": [],
-    "photoCount": 0,
+    "photoCount": 1,
     "createdAt": "2026-10-24T23:01:09.000Z",
     "optedOut": false,
     "highVolumeUntagged": true
@@ -375854,7 +375854,7 @@
     "lng": -92.3268889,
     "locationId": "tyler",
     "tags": [],
-    "photoCount": 0,
+    "photoCount": 1,
     "createdAt": "2026-10-26T00:29:53.000Z",
     "optedOut": false,
     "highVolumeUntagged": true
@@ -376480,7 +376480,7 @@
     "lng": -90.339992,
     "locationId": "tyler",
     "tags": [],
-    "photoCount": 0,
+    "photoCount": 1,
     "createdAt": "2025-08-16T00:24:07.000Z",
     "optedOut": false,
     "highVolumeUntagged": true
@@ -376506,7 +376506,7 @@
     "lng": -86.08601550000002,
     "locationId": "tyler",
     "tags": [],
-    "photoCount": 0,
+    "photoCount": 1,
     "createdAt": "2026-11-17T02:33:18.000Z",
     "optedOut": false,
     "highVolumeUntagged": true
@@ -376874,5 +376874,17 @@
     "createdAt": "2026-10-28T00:34:19.000Z",
     "optedOut": false,
     "highVolumeUntagged": true
+  },
+  {
+    "id": "112477914",
+    "companycamProjectId": "112477914",
+    "address": "1306 Mazurek Blvd, Pensacola, FL, 32514",
+    "lat": 30.5140498430878,
+    "lng": -87.2418710589409,
+    "locationId": "tyler",
+    "tags": [],
+    "photoCount": 1,
+    "createdAt": "2026-08-18T01:31:53.000Z",
+    "optedOut": false
   }
 ]
