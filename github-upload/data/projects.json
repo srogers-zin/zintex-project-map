@@ -376597,7 +376597,7 @@
     "lng": -92.72381299999999,
     "locationId": "tyler",
     "tags": [],
-    "photoCount": 0,
+    "photoCount": 2,
     "createdAt": "2026-11-05T17:36:20.000Z",
     "optedOut": false,
     "highVolumeUntagged": true
@@ -377211,5 +377211,41 @@
     "createdAt": "2026-07-21T22:40:38.000Z",
     "optedOut": false,
     "highVolumeUntagged": true
+  },
+  {
+    "id": "119717865",
+    "companycamProjectId": "119717865",
+    "address": "1117 Meadow Dr, Lake Charles, LA, 70607",
+    "lat": 30.1818411,
+    "lng": -93.20445099999999,
+    "locationId": "tyler",
+    "tags": [],
+    "photoCount": 1,
+    "createdAt": "2026-11-26T23:39:54.000Z",
+    "optedOut": false
+  },
+  {
+    "id": "119708911",
+    "companycamProjectId": "119708911",
+    "address": "6 Davo Rd, Tylertown, MS, 39667",
+    "lat": 31.122758,
+    "lng": -90.1068633,
+    "locationId": "tyler",
+    "tags": [],
+    "photoCount": 1,
+    "createdAt": "2026-11-26T03:46:23.000Z",
+    "optedOut": false
+  },
+  {
+    "id": "118104138",
+    "companycamProjectId": "118104138",
+    "address": "313 Sweetbriar Dr, Tallahassee, FL, 32312",
+    "lat": 30.4784183,
+    "lng": -84.28776669999999,
+    "locationId": "tyler",
+    "tags": [],
+    "photoCount": 1,
+    "createdAt": "2026-11-03T00:41:05.000Z",
+    "optedOut": false
   }
 ]
