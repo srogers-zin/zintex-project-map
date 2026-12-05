@@ -375724,7 +375724,7 @@
     "lng": -94.1576375439763,
     "locationId": "tyler",
     "tags": [],
-    "photoCount": 0,
+    "photoCount": 1,
     "createdAt": "2026-11-25T01:50:28.000Z",
     "optedOut": false,
     "highVolumeUntagged": true
@@ -376727,7 +376727,7 @@
     "lng": -90.03345033153892,
     "locationId": "tyler",
     "tags": [],
-    "photoCount": 0,
+    "photoCount": 1,
     "createdAt": "2026-11-25T22:16:50.000Z",
     "optedOut": false,
     "highVolumeUntagged": true
@@ -376999,7 +376999,7 @@
     "lng": -89.1497382,
     "locationId": "tyler",
     "tags": [],
-    "photoCount": 0,
+    "photoCount": 1,
     "createdAt": "2026-11-29T17:32:04.000Z",
     "optedOut": false,
     "highVolumeUntagged": true
@@ -377038,7 +377038,7 @@
     "lng": -84.58571800000001,
     "locationId": "tyler",
     "tags": [],
-    "photoCount": 0,
+    "photoCount": 1,
     "createdAt": "2026-10-31T16:42:53.000Z",
     "optedOut": false,
     "highVolumeUntagged": true
@@ -377399,7 +377399,7 @@
     "lng": -87.21848849999999,
     "locationId": "tyler",
     "tags": [],
-    "photoCount": 0,
+    "photoCount": 1,
     "createdAt": "2026-11-28T17:52:38.000Z",
     "optedOut": false,
     "highVolumeUntagged": true
@@ -377533,5 +377533,29 @@
     "createdAt": "2026-11-26T00:39:51.000Z",
     "optedOut": false,
     "highVolumeUntagged": true
+  },
+  {
+    "id": "117893461",
+    "companycamProjectId": "117893461",
+    "address": "504 NE Victoria Dr, Lee's Summit, Missouri, 64086",
+    "lat": 38.938862,
+    "lng": -94.3692227,
+    "locationId": "wichita-falls",
+    "tags": [],
+    "photoCount": 1,
+    "createdAt": "2026-10-30T01:14:04.000Z",
+    "optedOut": false
+  },
+  {
+    "id": "117891282",
+    "companycamProjectId": "117891282",
+    "address": "115 Burguieres Ln, Destrehan, Louisiana, 70047",
+    "lat": 29.9524868,
+    "lng": -90.376792,
+    "locationId": "tyler",
+    "tags": [],
+    "photoCount": 2,
+    "createdAt": "2026-10-30T00:07:02.000Z",
+    "optedOut": false
   }
 ]
