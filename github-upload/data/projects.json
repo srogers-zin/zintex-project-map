@@ -375841,7 +375841,7 @@
     "lng": -92.41005439999999,
     "locationId": "tyler",
     "tags": [],
-    "photoCount": 0,
+    "photoCount": 1,
     "createdAt": "2026-10-27T00:53:16.000Z",
     "optedOut": false,
     "highVolumeUntagged": true
@@ -377321,7 +377321,7 @@
     "lng": -93.77017230000001,
     "locationId": "tyler",
     "tags": [],
-    "photoCount": 0,
+    "photoCount": 1,
     "createdAt": "2026-11-23T22:24:40.000Z",
     "optedOut": false,
     "highVolumeUntagged": true
@@ -377373,7 +377373,7 @@
     "lng": -92.42637739999999,
     "locationId": "tyler",
     "tags": [],
-    "photoCount": 0,
+    "photoCount": 1,
     "createdAt": "2026-08-19T01:21:30.000Z",
     "optedOut": false,
     "highVolumeUntagged": true
@@ -377556,6 +377556,42 @@
     "tags": [],
     "photoCount": 2,
     "createdAt": "2026-10-30T00:07:02.000Z",
+    "optedOut": false
+  },
+  {
+    "id": "119564241",
+    "companycamProjectId": "119564241",
+    "address": "324 W 4th St, Solomon, KS, 67480",
+    "lat": 38.9185758,
+    "lng": -97.3768844,
+    "locationId": "amarillo",
+    "tags": [],
+    "photoCount": 1,
+    "createdAt": "2026-11-23T23:45:16.000Z",
+    "optedOut": false
+  },
+  {
+    "id": "116721221",
+    "companycamProjectId": "116721221",
+    "address": "125 Bears Shadow Ln, Junction City, AR, 71749",
+    "lat": 33.0687799,
+    "lng": -92.881293,
+    "locationId": "tyler",
+    "tags": [],
+    "photoCount": 1,
+    "createdAt": "2026-10-14T13:26:58.000Z",
+    "optedOut": false
+  },
+  {
+    "id": "118404737",
+    "companycamProjectId": "118404737",
+    "address": "2900 Watercrest Dr, Fort Worth, TX",
+    "lat": 32.8156063,
+    "lng": -97.4746231,
+    "locationId": "dfw",
+    "tags": [],
+    "photoCount": 2,
+    "createdAt": "2026-11-06T00:11:53.000Z",
     "optedOut": false
   }
 ]
