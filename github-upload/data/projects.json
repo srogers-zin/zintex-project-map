@@ -377866,5 +377866,31 @@
     "createdAt": "2025-11-04T01:35:50.000Z",
     "optedOut": false,
     "highVolumeUntagged": true
+  },
+  {
+    "id": "120231713",
+    "companycamProjectId": "120231713",
+    "address": "314 Goldenwood St, Mandeville, LA, 70448",
+    "lat": 30.3739516,
+    "lng": -90.0723246,
+    "locationId": "tyler",
+    "tags": [],
+    "photoCount": 0,
+    "createdAt": "2026-12-05T23:21:42.000Z",
+    "optedOut": false,
+    "highVolumeUntagged": true
+  },
+  {
+    "id": "120211944",
+    "companycamProjectId": "120211944",
+    "address": "12513 Cannon Rd, Rogers, Arkansas, 72756",
+    "lat": 36.4086177,
+    "lng": -94.10519339999999,
+    "locationId": "tyler",
+    "tags": [],
+    "photoCount": 0,
+    "createdAt": "2026-12-05T01:43:13.000Z",
+    "optedOut": false,
+    "highVolumeUntagged": true
   }
 ]
