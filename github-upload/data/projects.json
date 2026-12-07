@@ -372614,7 +372614,7 @@
     "lng": -93.66763639999999,
     "locationId": "tyler",
     "tags": [],
-    "photoCount": 0,
+    "photoCount": 1,
     "createdAt": "2026-10-12T02:40:27.000Z",
     "optedOut": false,
     "highVolumeUntagged": true
@@ -376740,7 +376740,7 @@
     "lng": -92.0481636375189,
     "locationId": "tyler",
     "tags": [],
-    "photoCount": 0,
+    "photoCount": 1,
     "createdAt": "2026-11-24T22:43:37.000Z",
     "optedOut": false,
     "highVolumeUntagged": true
@@ -377892,5 +377892,17 @@
     "createdAt": "2026-12-05T01:43:13.000Z",
     "optedOut": false,
     "highVolumeUntagged": true
+  },
+  {
+    "id": "116564513",
+    "companycamProjectId": "116564513",
+    "address": "41 Angelina Dr, Augusta, Kansas, 67010",
+    "lat": 37.7043819,
+    "lng": -96.9733905,
+    "locationId": "wichita-falls",
+    "tags": [],
+    "photoCount": 1,
+    "createdAt": "2026-10-12T18:27:22.000Z",
+    "optedOut": false
   }
 ]
