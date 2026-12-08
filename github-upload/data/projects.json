@@ -377926,7 +377926,7 @@
     "lng": -90.242075,
     "locationId": "tyler",
     "tags": [],
-    "photoCount": 0,
+    "photoCount": 1,
     "createdAt": "2026-11-06T01:21:30.000Z",
     "optedOut": false,
     "highVolumeUntagged": true
@@ -378099,5 +378099,17 @@
     "createdAt": "2025-11-05T05:13:30.000Z",
     "optedOut": false,
     "highVolumeUntagged": true
+  },
+  {
+    "id": "117969256",
+    "companycamProjectId": "117969256",
+    "address": "7920 NW Echo Rd, Lawton, Oklahoma, 73505",
+    "lat": 34.633097,
+    "lng": -98.49006039999999,
+    "locationId": "wichita-falls",
+    "tags": [],
+    "photoCount": 1,
+    "createdAt": "2026-10-31T00:33:49.000Z",
+    "optedOut": false
   }
 ]
