@@ -375982,7 +375982,7 @@
     "lng": -93.4346254,
     "locationId": "tyler",
     "tags": [],
-    "photoCount": 0,
+    "photoCount": 1,
     "createdAt": "2026-11-12T14:14:26.000Z",
     "optedOut": false,
     "highVolumeUntagged": true
@@ -377784,7 +377784,7 @@
     "lng": -89.0944026,
     "locationId": "tyler",
     "tags": [],
-    "photoCount": 0,
+    "photoCount": 1,
     "createdAt": "2026-09-03T01:25:01.000Z",
     "optedOut": false,
     "highVolumeUntagged": true
@@ -378250,7 +378250,7 @@
     "lng": -86.7543822,
     "locationId": "tyler",
     "tags": [],
-    "photoCount": 0,
+    "photoCount": 1,
     "createdAt": "2026-11-03T01:40:56.000Z",
     "optedOut": false,
     "highVolumeUntagged": true
@@ -378397,5 +378397,17 @@
     "createdAt": "2026-12-04T01:19:29.000Z",
     "optedOut": false,
     "highVolumeUntagged": true
+  },
+  {
+    "id": "116380383",
+    "companycamProjectId": "116380383",
+    "address": "22480 W 220th St, Spring Hill, Kansas, 66083",
+    "lat": 38.730576,
+    "lng": -94.84523569999999,
+    "locationId": "wichita-falls",
+    "tags": [],
+    "photoCount": 1,
+    "createdAt": "2026-10-09T00:47:02.000Z",
+    "optedOut": false
   }
 ]
