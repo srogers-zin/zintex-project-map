@@ -371028,7 +371028,7 @@
     "lng": -90.16370669999999,
     "locationId": "tyler",
     "tags": [],
-    "photoCount": 0,
+    "photoCount": 1,
     "createdAt": "2026-11-07T01:03:24.000Z",
     "optedOut": false,
     "highVolumeUntagged": true
@@ -377771,7 +377771,7 @@
     "lng": -89.5557881,
     "locationId": "tyler",
     "tags": [],
-    "photoCount": 0,
+    "photoCount": 3,
     "createdAt": "2026-10-22T17:08:28.000Z",
     "optedOut": false,
     "highVolumeUntagged": true
@@ -377991,7 +377991,7 @@
     "lng": -85.6104184,
     "locationId": "tyler",
     "tags": [],
-    "photoCount": 0,
+    "photoCount": 3,
     "createdAt": "2026-11-13T01:42:31.000Z",
     "optedOut": false,
     "highVolumeUntagged": true
@@ -378185,7 +378185,7 @@
     "lng": -90.0560249,
     "locationId": "tyler",
     "tags": [],
-    "photoCount": 0,
+    "photoCount": 1,
     "createdAt": "2026-12-04T04:00:21.000Z",
     "optedOut": false,
     "highVolumeUntagged": true
@@ -378812,5 +378812,29 @@
     "createdAt": "2026-11-18T19:08:52.000Z",
     "optedOut": false,
     "highVolumeUntagged": true
+  },
+  {
+    "id": "118925238",
+    "companycamProjectId": "118925238",
+    "address": "1605 Kolopakin Nene, Tallahassee, FL, 32301",
+    "lat": 30.427087195686248,
+    "lng": -84.2543438449502,
+    "locationId": "tyler",
+    "tags": [],
+    "photoCount": 1,
+    "createdAt": "2026-11-13T17:43:22.000Z",
+    "optedOut": false
+  },
+  {
+    "id": "120000013",
+    "companycamProjectId": "120000013",
+    "address": "392 Dan George Rd, Mendenhall, MS, 39114",
+    "lat": 31.9564236,
+    "lng": -89.7946858,
+    "locationId": "tyler",
+    "tags": [],
+    "photoCount": 1,
+    "createdAt": "2026-12-02T17:59:57.000Z",
+    "optedOut": false
   }
 ]
