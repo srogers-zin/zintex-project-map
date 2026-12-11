@@ -378923,7 +378923,7 @@
     "lng": -89.9039684,
     "locationId": "tyler",
     "tags": [],
-    "photoCount": 0,
+    "photoCount": 1,
     "createdAt": "2026-12-04T23:49:28.000Z",
     "optedOut": false,
     "highVolumeUntagged": true
@@ -378962,7 +378962,7 @@
     "lng": -101.4531924,
     "locationId": "midland-odessa",
     "tags": [],
-    "photoCount": 0,
+    "photoCount": 1,
     "createdAt": "2026-12-03T02:06:59.000Z",
     "optedOut": false,
     "highVolumeUntagged": true
@@ -379148,5 +379148,17 @@
     "createdAt": "2026-11-19T01:30:12.000Z",
     "optedOut": false,
     "highVolumeUntagged": true
+  },
+  {
+    "id": "119250842",
+    "companycamProjectId": "119250842",
+    "address": "1013 Rex Ct, Boonville, Missouri, 65233",
+    "lat": 38.9614723,
+    "lng": -92.7593667,
+    "locationId": "wichita-falls",
+    "tags": [],
+    "photoCount": 1,
+    "createdAt": "2026-11-18T18:53:23.000Z",
+    "optedOut": false
   }
 ]
