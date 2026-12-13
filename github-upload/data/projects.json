@@ -379459,5 +379459,70 @@
     "createdAt": "2026-12-11T03:07:24.000Z",
     "optedOut": false,
     "highVolumeUntagged": true
+  },
+  {
+    "id": "120245508",
+    "companycamProjectId": "120245508",
+    "address": "1002 Meloan Dr, Jackson, Mississippi, 39209",
+    "lat": 32.3031506,
+    "lng": -90.2286342,
+    "locationId": "tyler",
+    "tags": [],
+    "photoCount": 0,
+    "createdAt": "2026-12-07T01:34:45.000Z",
+    "optedOut": false,
+    "highVolumeUntagged": true
+  },
+  {
+    "id": "117627701",
+    "companycamProjectId": "117627701",
+    "address": "3775 Apel Rd, Wamego, KS, 66547",
+    "lat": 39.19840073787954,
+    "lng": -96.39253690838812,
+    "locationId": "wichita-falls",
+    "tags": [],
+    "photoCount": 0,
+    "createdAt": "2026-10-27T02:56:01.000Z",
+    "optedOut": false,
+    "highVolumeUntagged": true
+  },
+  {
+    "id": "120673660",
+    "companycamProjectId": "120673660",
+    "address": "15354 Summerfield Dr, Gulfport, MS, 39503",
+    "lat": 30.5095707,
+    "lng": -89.0810316,
+    "locationId": "tyler",
+    "tags": [],
+    "photoCount": 0,
+    "createdAt": "2026-12-13T04:04:20.000Z",
+    "optedOut": false,
+    "highVolumeUntagged": true
+  },
+  {
+    "id": "117625531",
+    "companycamProjectId": "117625531",
+    "address": "1609 Olive St, Durant, Oklahoma, 74701",
+    "lat": 34.0023923,
+    "lng": -96.39352140000001,
+    "locationId": "dfw",
+    "tags": [],
+    "photoCount": 0,
+    "createdAt": "2026-10-27T01:32:15.000Z",
+    "optedOut": false,
+    "highVolumeUntagged": true
+  },
+  {
+    "id": "120671116",
+    "companycamProjectId": "120671116",
+    "address": "1720 Pasadena Ave, Metairie, LA, 70001",
+    "lat": 29.9899561,
+    "lng": -90.1755216,
+    "locationId": "tyler",
+    "tags": [],
+    "photoCount": 0,
+    "createdAt": "2026-12-12T22:02:57.000Z",
+    "optedOut": false,
+    "highVolumeUntagged": true
   }
 ]
