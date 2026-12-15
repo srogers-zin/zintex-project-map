@@ -379208,7 +379208,7 @@
     "lng": -97.6259923,
     "locationId": "wichita-falls",
     "tags": [],
-    "photoCount": 1,
+    "photoCount": 2,
     "createdAt": "2026-10-14T17:27:22.000Z",
     "optedOut": false,
     "highVolumeUntagged": true
@@ -379598,7 +379598,7 @@
     "lng": -89.8125048,
     "locationId": "tyler",
     "tags": [],
-    "photoCount": 0,
+    "photoCount": 1,
     "createdAt": "2026-12-04T01:19:30.000Z",
     "optedOut": false,
     "highVolumeUntagged": true
@@ -379611,7 +379611,7 @@
     "lng": -84.1302619,
     "locationId": "tyler",
     "tags": [],
-    "photoCount": 0,
+    "photoCount": 1,
     "createdAt": "2026-11-13T01:06:43.000Z",
     "optedOut": false,
     "highVolumeUntagged": true
@@ -379637,7 +379637,7 @@
     "lng": -93.2545445,
     "locationId": "tyler",
     "tags": [],
-    "photoCount": 0,
+    "photoCount": 1,
     "createdAt": "2026-11-15T01:46:23.000Z",
     "optedOut": false,
     "highVolumeUntagged": true
@@ -379676,7 +379676,7 @@
     "lng": -90.7773258,
     "locationId": "tyler",
     "tags": [],
-    "photoCount": 0,
+    "photoCount": 1,
     "createdAt": "2026-11-10T22:53:21.000Z",
     "optedOut": false,
     "highVolumeUntagged": true
@@ -379689,7 +379689,7 @@
     "lng": -101.379744,
     "locationId": "midland-odessa",
     "tags": [],
-    "photoCount": 0,
+    "photoCount": 1,
     "createdAt": "2026-11-24T01:38:54.000Z",
     "optedOut": false,
     "highVolumeUntagged": true
@@ -379914,5 +379914,17 @@
     "createdAt": "2026-12-12T19:25:28.000Z",
     "optedOut": false,
     "highVolumeUntagged": true
+  },
+  {
+    "id": "118716260",
+    "companycamProjectId": "118716260",
+    "address": "24092 Lanier St, Tallahassee, FL, 32310",
+    "lat": 30.4014062,
+    "lng": -84.62279649999999,
+    "locationId": "tyler",
+    "tags": [],
+    "photoCount": 1,
+    "createdAt": "2026-11-11T00:02:05.000Z",
+    "optedOut": false
   }
 ]
