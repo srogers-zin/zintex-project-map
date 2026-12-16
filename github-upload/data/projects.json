@@ -376571,7 +376571,7 @@
     "lng": -93.8263032,
     "locationId": "tyler",
     "tags": [],
-    "photoCount": 0,
+    "photoCount": 1,
     "createdAt": "2026-11-12T01:21:36.000Z",
     "optedOut": false,
     "highVolumeUntagged": true
@@ -379546,7 +379546,7 @@
     "lng": -99.7296832,
     "locationId": "abilene",
     "tags": [],
-    "photoCount": 0,
+    "photoCount": 1,
     "createdAt": "2026-12-06T18:00:58.000Z",
     "optedOut": false,
     "highVolumeUntagged": true
@@ -379559,7 +379559,7 @@
     "lng": -84.7281276,
     "locationId": "tyler",
     "tags": [],
-    "photoCount": 0,
+    "photoCount": 1,
     "createdAt": "2026-11-13T01:06:48.000Z",
     "optedOut": false,
     "highVolumeUntagged": true
@@ -379663,7 +379663,7 @@
     "lng": -93.0376517,
     "locationId": "tyler",
     "tags": [],
-    "photoCount": 0,
+    "photoCount": 2,
     "createdAt": "2026-12-08T17:37:43.000Z",
     "optedOut": false,
     "highVolumeUntagged": true
@@ -379754,7 +379754,7 @@
     "lng": -84.34229783713818,
     "locationId": "tyler",
     "tags": [],
-    "photoCount": 0,
+    "photoCount": 1,
     "createdAt": "2026-11-23T17:47:16.000Z",
     "optedOut": false,
     "highVolumeUntagged": true
@@ -379767,7 +379767,7 @@
     "lng": -90.1585965,
     "locationId": "tyler",
     "tags": [],
-    "photoCount": 0,
+    "photoCount": 1,
     "createdAt": "2026-11-21T02:33:32.000Z",
     "optedOut": false,
     "highVolumeUntagged": true
@@ -379780,7 +379780,7 @@
     "lng": -84.445816,
     "locationId": "tyler",
     "tags": [],
-    "photoCount": 0,
+    "photoCount": 1,
     "createdAt": "2026-11-20T02:18:22.000Z",
     "optedOut": false,
     "highVolumeUntagged": true
@@ -379793,7 +379793,7 @@
     "lng": -92.09137489999999,
     "locationId": "tyler",
     "tags": [],
-    "photoCount": 0,
+    "photoCount": 1,
     "createdAt": "2026-11-04T14:05:00.000Z",
     "optedOut": false,
     "highVolumeUntagged": true
@@ -379871,7 +379871,7 @@
     "lng": -92.09137489999999,
     "locationId": "tyler",
     "tags": [],
-    "photoCount": 0,
+    "photoCount": 1,
     "createdAt": "2026-11-04T14:21:00.000Z",
     "optedOut": false,
     "highVolumeUntagged": true
@@ -380173,5 +380173,29 @@
     "createdAt": "2026-10-30T05:26:42.000Z",
     "optedOut": false,
     "highVolumeUntagged": true
+  },
+  {
+    "id": "117622887",
+    "companycamProjectId": "117622887",
+    "address": "300 Morning Dew, Hesston, Kansas, 67062",
+    "lat": 38.1369069,
+    "lng": -97.44000439999999,
+    "locationId": "wichita-falls",
+    "tags": [],
+    "photoCount": 1,
+    "createdAt": "2026-10-27T00:13:10.000Z",
+    "optedOut": false
+  },
+  {
+    "id": "94850259",
+    "companycamProjectId": "94850259",
+    "address": "1430Road390, Allen, KS, 66833",
+    "lat": 38.6561191,
+    "lng": -96.1697173,
+    "locationId": "wichita-falls",
+    "tags": [],
+    "photoCount": 1,
+    "createdAt": "2025-11-22T22:58:03.000Z",
+    "optedOut": false
   }
 ]
