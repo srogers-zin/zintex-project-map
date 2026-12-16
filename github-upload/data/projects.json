@@ -101574,7 +101574,7 @@
     "lng": -97.4653307,
     "locationId": "wichita-falls",
     "tags": [],
-    "photoCount": 1,
+    "photoCount": 2,
     "createdAt": "2025-01-15T21:24:56.000Z",
     "optedOut": false,
     "customerName": "Bell, Robert"
@@ -379351,7 +379351,7 @@
     "lng": -86.6337159,
     "locationId": "tyler",
     "tags": [],
-    "photoCount": 0,
+    "photoCount": 1,
     "createdAt": "2026-11-13T02:18:47.000Z",
     "optedOut": false,
     "highVolumeUntagged": true
@@ -379715,7 +379715,7 @@
     "lng": -86.5538904,
     "locationId": "tyler",
     "tags": [],
-    "photoCount": 0,
+    "photoCount": 1,
     "createdAt": "2026-10-27T01:25:46.000Z",
     "optedOut": false,
     "highVolumeUntagged": true
@@ -379741,7 +379741,7 @@
     "lng": -99.7749164,
     "locationId": "abilene",
     "tags": [],
-    "photoCount": 0,
+    "photoCount": 1,
     "createdAt": "2026-10-29T18:58:48.000Z",
     "optedOut": false,
     "highVolumeUntagged": true
@@ -379974,7 +379974,7 @@
     "lng": -97.1697958186269,
     "locationId": "dfw",
     "tags": [],
-    "photoCount": 0,
+    "photoCount": 1,
     "createdAt": "2026-12-04T02:10:12.000Z",
     "optedOut": false,
     "highVolumeUntagged": true
@@ -380377,6 +380377,18 @@
     "tags": [],
     "photoCount": 1,
     "createdAt": "2025-09-24T00:50:45.000Z",
+    "optedOut": false
+  },
+  {
+    "id": "120337848",
+    "companycamProjectId": "120337848",
+    "address": "4179 Old Natchez Rd, Hazlehurst, Mississippi, 39083",
+    "lat": 31.8735925,
+    "lng": -90.4266174,
+    "locationId": "tyler",
+    "tags": [],
+    "photoCount": 1,
+    "createdAt": "2026-12-08T01:10:59.000Z",
     "optedOut": false
   }
 ]
