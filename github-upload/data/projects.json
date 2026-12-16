@@ -352546,7 +352546,7 @@
     "lng": -97.2599448,
     "locationId": "wichita-falls",
     "tags": [],
-    "photoCount": 0,
+    "photoCount": 1,
     "createdAt": "2026-10-22T00:15:58.000Z",
     "optedOut": false,
     "highVolumeUntagged": true
@@ -379702,7 +379702,7 @@
     "lng": -96.84845059999999,
     "locationId": "wichita-falls",
     "tags": [],
-    "photoCount": 0,
+    "photoCount": 1,
     "createdAt": "2026-10-27T16:13:52.000Z",
     "optedOut": false,
     "highVolumeUntagged": true
@@ -379935,7 +379935,7 @@
     "lng": -102.011976,
     "locationId": "midland-odessa",
     "tags": [],
-    "photoCount": 0,
+    "photoCount": 1,
     "createdAt": "2026-10-27T17:25:00.000Z",
     "optedOut": false,
     "highVolumeUntagged": true
@@ -379987,7 +379987,7 @@
     "lng": -98.6597417,
     "locationId": "wichita-falls",
     "tags": [],
-    "photoCount": 0,
+    "photoCount": 1,
     "createdAt": "2026-10-24T21:54:57.000Z",
     "optedOut": false,
     "highVolumeUntagged": true
@@ -380366,5 +380366,17 @@
     "createdAt": "2026-12-15T02:53:12.000Z",
     "optedOut": false,
     "highVolumeUntagged": true
+  },
+  {
+    "id": "91208400",
+    "companycamProjectId": "91208400",
+    "address": "14139 SW 140th St, Rose Hill, Kansas, 67133",
+    "lat": 37.6205108,
+    "lng": -97.1019316,
+    "locationId": "wichita-falls",
+    "tags": [],
+    "photoCount": 1,
+    "createdAt": "2025-09-24T00:50:45.000Z",
+    "optedOut": false
   }
 ]
