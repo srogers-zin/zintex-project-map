@@ -379312,7 +379312,7 @@
     "lng": -92.9075366,
     "locationId": "tyler",
     "tags": [],
-    "photoCount": 0,
+    "photoCount": 1,
     "createdAt": "2026-11-21T02:33:32.000Z",
     "optedOut": false,
     "highVolumeUntagged": true
@@ -380585,5 +380585,17 @@
     "createdAt": "2026-04-22T12:04:49.000Z",
     "optedOut": false,
     "highVolumeUntagged": true
+  },
+  {
+    "id": "118721217",
+    "companycamProjectId": "118721217",
+    "address": "1602 Palm Blvd S, Niceville, Florida, 32578",
+    "lat": 30.5001935,
+    "lng": -86.47455099999999,
+    "locationId": "tyler",
+    "tags": [],
+    "photoCount": 1,
+    "createdAt": "2026-11-11T02:34:05.000Z",
+    "optedOut": false
   }
 ]
