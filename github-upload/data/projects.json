@@ -380026,7 +380026,7 @@
     "lng": -88.8411095,
     "locationId": "tyler",
     "tags": [],
-    "photoCount": 0,
+    "photoCount": 2,
     "createdAt": "2026-12-10T01:07:37.000Z",
     "optedOut": false,
     "highVolumeUntagged": true
@@ -380836,7 +380836,7 @@
     "lng": -98.47360289999999,
     "locationId": "amarillo",
     "tags": [],
-    "photoCount": 0,
+    "photoCount": 1,
     "createdAt": "2026-12-04T15:40:20.000Z",
     "optedOut": false,
     "highVolumeUntagged": true
@@ -380970,5 +380970,17 @@
     "createdAt": "2026-12-16T17:36:54.000Z",
     "optedOut": false,
     "highVolumeUntagged": true
+  },
+  {
+    "id": "120506472",
+    "companycamProjectId": "120506472",
+    "address": "341 Cotton Ave, Eunice, Louisiana, 70535",
+    "lat": 30.4854435,
+    "lng": -92.4121637,
+    "locationId": "tyler",
+    "tags": [],
+    "photoCount": 1,
+    "createdAt": "2026-12-10T01:02:03.000Z",
+    "optedOut": false
   }
 ]
