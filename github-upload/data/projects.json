@@ -380284,7 +380284,7 @@
     "lng": -85.66579360000001,
     "locationId": "tyler",
     "tags": [],
-    "photoCount": 0,
+    "photoCount": 2,
     "createdAt": "2026-12-11T03:02:32.000Z",
     "optedOut": false,
     "highVolumeUntagged": true
@@ -380596,6 +380596,42 @@
     "tags": [],
     "photoCount": 1,
     "createdAt": "2026-11-11T02:34:05.000Z",
+    "optedOut": false
+  },
+  {
+    "id": "120426148",
+    "companycamProjectId": "120426148",
+    "address": "128 Pinewood Pl, Thomasville, Georgia, 31792",
+    "lat": 30.8092093,
+    "lng": -83.9815718,
+    "locationId": "tyler",
+    "tags": [],
+    "photoCount": 1,
+    "createdAt": "2026-12-09T01:03:14.000Z",
+    "optedOut": false
+  },
+  {
+    "id": "120381886",
+    "companycamProjectId": "120381886",
+    "address": "8301 S Hemlock Ave, Broken Arrow, OK, 74011",
+    "lat": 35.973640209785984,
+    "lng": -95.82437446340919,
+    "locationId": "wichita-falls",
+    "tags": [],
+    "photoCount": 1,
+    "createdAt": "2026-12-08T17:50:44.000Z",
+    "optedOut": false
+  },
+  {
+    "id": "120381398",
+    "companycamProjectId": "120381398",
+    "address": "8301 S Hemlock Ave, Broken Arrow, OK, 74011",
+    "lat": 35.973560202279735,
+    "lng": -95.82445275038481,
+    "locationId": "wichita-falls",
+    "tags": [],
+    "photoCount": 1,
+    "createdAt": "2026-12-08T17:47:06.000Z",
     "optedOut": false
   }
 ]
