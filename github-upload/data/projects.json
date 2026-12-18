@@ -379442,7 +379442,7 @@
     "lng": -93.71737979999999,
     "locationId": "tyler",
     "tags": [],
-    "photoCount": 0,
+    "photoCount": 1,
     "createdAt": "2026-11-11T02:18:46.000Z",
     "optedOut": false,
     "highVolumeUntagged": true
@@ -380632,6 +380632,18 @@
     "tags": [],
     "photoCount": 1,
     "createdAt": "2026-12-08T17:47:06.000Z",
+    "optedOut": false
+  },
+  {
+    "id": "118604040",
+    "companycamProjectId": "118604040",
+    "address": "182 Pear Orchard Dr, Brandon, MS, 39042",
+    "lat": 32.29204015745684,
+    "lng": -90.00204116106033,
+    "locationId": "tyler",
+    "tags": [],
+    "photoCount": 1,
+    "createdAt": "2026-11-09T20:22:48.000Z",
     "optedOut": false
   }
 ]
