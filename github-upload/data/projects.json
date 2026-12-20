@@ -381281,5 +381281,70 @@
     "createdAt": "2026-11-06T01:09:09.000Z",
     "optedOut": false,
     "highVolumeUntagged": true
+  },
+  {
+    "id": "120426837",
+    "companycamProjectId": "120426837",
+    "address": "2315 Scenic Rd, Midland, Texas, 79705",
+    "lat": 32.0562648,
+    "lng": -102.0580924,
+    "locationId": "midland-odessa",
+    "tags": [],
+    "photoCount": 0,
+    "createdAt": "2026-12-09T01:28:38.000Z",
+    "optedOut": false,
+    "highVolumeUntagged": true
+  },
+  {
+    "id": "121056054",
+    "companycamProjectId": "121056054",
+    "address": "1207 10th St, Shallowater, Texas, 79363",
+    "lat": 33.6916579,
+    "lng": -101.9913374,
+    "locationId": "lubbock",
+    "tags": [],
+    "photoCount": 0,
+    "createdAt": "2026-12-19T01:15:30.000Z",
+    "optedOut": false,
+    "highVolumeUntagged": true
+  },
+  {
+    "id": "96167517",
+    "companycamProjectId": "96167517",
+    "address": "481 Dublin Dr, Ardmore, Oklahoma, 73401",
+    "lat": 34.1986848,
+    "lng": -96.99543299999999,
+    "locationId": "wichita-falls",
+    "tags": [],
+    "photoCount": 0,
+    "createdAt": "2025-12-20T01:10:10.000Z",
+    "optedOut": false,
+    "highVolumeUntagged": true
+  },
+  {
+    "id": "98677720",
+    "companycamProjectId": "98677720",
+    "address": "5848 Colquitt Rd, Keithville, Louisiana, 71047",
+    "lat": 32.3620319,
+    "lng": -93.86123950000001,
+    "locationId": "tyler",
+    "tags": [],
+    "photoCount": 0,
+    "createdAt": "2026-02-10T02:15:03.000Z",
+    "optedOut": false,
+    "highVolumeUntagged": true
+  },
+  {
+    "id": "90458201",
+    "companycamProjectId": "90458201",
+    "address": "3780 E 223rd St S, Warner, Oklahoma, 74469",
+    "lat": 35.4372866,
+    "lng": -95.3211767,
+    "locationId": "wichita-falls",
+    "tags": [],
+    "photoCount": 0,
+    "createdAt": "2025-09-11T01:14:31.000Z",
+    "optedOut": false,
+    "highVolumeUntagged": true
   }
 ]
