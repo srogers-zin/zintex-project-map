@@ -380415,7 +380415,7 @@
     "photoCount": 0,
     "createdAt": "2026-10-29T00:18:48.000Z",
     "optedOut": false,
-    "highVolumeUntagged": true
+    "highVolumeUntagged": false
   },
   {
     "id": "102549879",
@@ -381344,6 +381344,58 @@
     "tags": [],
     "photoCount": 0,
     "createdAt": "2025-09-11T01:14:31.000Z",
+    "optedOut": false,
+    "highVolumeUntagged": true
+  },
+  {
+    "id": "118999338",
+    "companycamProjectId": "118999338",
+    "address": "1137 Plantation Ct, Jackson, Mississippi, 39211",
+    "lat": 32.388782,
+    "lng": -90.13903239999999,
+    "locationId": "tyler",
+    "tags": [],
+    "photoCount": 0,
+    "createdAt": "2026-11-15T23:27:34.000Z",
+    "optedOut": false,
+    "highVolumeUntagged": true
+  },
+  {
+    "id": "118627273",
+    "companycamProjectId": "118627273",
+    "address": "87 Amy Rd, Pocahontas, Arkansas, 72455",
+    "lat": 36.2810624,
+    "lng": -91.04367189999999,
+    "locationId": "tyler",
+    "tags": [],
+    "photoCount": 0,
+    "createdAt": "2026-11-10T01:45:47.000Z",
+    "optedOut": false,
+    "highVolumeUntagged": true
+  },
+  {
+    "id": "119364873",
+    "companycamProjectId": "119364873",
+    "address": "6336 Hickory Ridge Blvd, City of St. George, LA, 70817",
+    "lat": 30.393908,
+    "lng": -91.0306136,
+    "locationId": "tyler",
+    "tags": [],
+    "photoCount": 0,
+    "createdAt": "2026-11-20T00:47:59.000Z",
+    "optedOut": false,
+    "highVolumeUntagged": true
+  },
+  {
+    "id": "119958518",
+    "companycamProjectId": "119958518",
+    "address": "700 Morningside Dr, Duson, LA, 70529",
+    "lat": 30.1881626,
+    "lng": -92.1689846,
+    "locationId": "tyler",
+    "tags": [],
+    "photoCount": 0,
+    "createdAt": "2026-12-02T05:56:33.000Z",
     "optedOut": false,
     "highVolumeUntagged": true
   }
