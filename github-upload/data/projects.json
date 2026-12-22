@@ -380555,7 +380555,7 @@
     "lng": -91.8853427,
     "locationId": "tyler",
     "tags": [],
-    "photoCount": 0,
+    "photoCount": 1,
     "createdAt": "2026-12-11T01:02:44.000Z",
     "optedOut": false,
     "highVolumeUntagged": true
@@ -381697,5 +381697,29 @@
     "createdAt": "2025-05-12T21:20:13.000Z",
     "optedOut": false,
     "highVolumeUntagged": true
+  },
+  {
+    "id": "120682263",
+    "companycamProjectId": "120682263",
+    "address": "103 Cedar Cir, Brandon, Mississippi, 39047",
+    "lat": 32.3951264,
+    "lng": -89.9440078,
+    "locationId": "tyler",
+    "tags": [],
+    "photoCount": 1,
+    "createdAt": "2026-12-14T01:17:30.000Z",
+    "optedOut": false
+  },
+  {
+    "id": "118625740",
+    "companycamProjectId": "118625740",
+    "address": "2613 Stonegate Dr, Tallahassee, Florida, 32308",
+    "lat": 30.4934919,
+    "lng": -84.2254126,
+    "locationId": "tyler",
+    "tags": [],
+    "photoCount": 1,
+    "createdAt": "2026-11-10T01:05:31.000Z",
+    "optedOut": false
   }
 ]
