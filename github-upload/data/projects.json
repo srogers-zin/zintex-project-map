@@ -381498,7 +381498,7 @@
     "lng": -91.1601835,
     "locationId": "tyler",
     "tags": [],
-    "photoCount": 0,
+    "photoCount": 1,
     "createdAt": "2026-12-04T07:07:48.000Z",
     "optedOut": false,
     "highVolumeUntagged": true
@@ -381615,7 +381615,7 @@
     "lng": -89.03850949999999,
     "locationId": "tyler",
     "tags": [],
-    "photoCount": 0,
+    "photoCount": 1,
     "createdAt": "2026-10-31T01:15:45.000Z",
     "optedOut": false,
     "highVolumeUntagged": true
@@ -381720,6 +381720,18 @@
     "tags": [],
     "photoCount": 1,
     "createdAt": "2026-11-10T01:05:31.000Z",
+    "optedOut": false
+  },
+  {
+    "id": "120763085",
+    "companycamProjectId": "120763085",
+    "address": "721 capital Kinsley ks, Kinsley, Kansas, 67547",
+    "lat": 37.9230724,
+    "lng": -99.4098384,
+    "locationId": "amarillo",
+    "tags": [],
+    "photoCount": 1,
+    "createdAt": "2026-12-15T02:25:59.000Z",
     "optedOut": false
   }
 ]
