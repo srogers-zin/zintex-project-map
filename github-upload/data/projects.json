@@ -382071,5 +382071,18 @@
     "createdAt": "2026-12-18T01:39:33.000Z",
     "optedOut": false,
     "highVolumeUntagged": true
+  },
+  {
+    "id": "121227021",
+    "companycamProjectId": "121227021",
+    "address": "116926 S 4120 Rd, Eufaula, Oklahoma, 74432",
+    "lat": 35.3200998,
+    "lng": -95.6835981,
+    "locationId": "wichita-falls",
+    "tags": [],
+    "photoCount": 0,
+    "createdAt": "2026-12-23T01:21:02.000Z",
+    "optedOut": false,
+    "highVolumeUntagged": true
   }
 ]
