@@ -382084,5 +382084,70 @@
     "createdAt": "2026-12-23T01:21:02.000Z",
     "optedOut": false,
     "highVolumeUntagged": true
+  },
+  {
+    "id": "118962253",
+    "companycamProjectId": "118962253",
+    "address": "72149 Formosa Dr, Covington, Louisiana, 70433",
+    "lat": 30.4808315,
+    "lng": -90.07626289999999,
+    "locationId": "tyler",
+    "tags": [],
+    "photoCount": 0,
+    "createdAt": "2026-11-14T01:45:38.000Z",
+    "optedOut": false,
+    "highVolumeUntagged": true
+  },
+  {
+    "id": "120966925",
+    "companycamProjectId": "120966925",
+    "address": "15078 Joe Sevario Rd, Gonzales, LA, 70737",
+    "lat": 30.286405,
+    "lng": -90.90294999999999,
+    "locationId": "tyler",
+    "tags": [],
+    "photoCount": 0,
+    "createdAt": "2026-12-17T18:36:57.000Z",
+    "optedOut": false,
+    "highVolumeUntagged": true
+  },
+  {
+    "id": "121056193",
+    "companycamProjectId": "121056193",
+    "address": "3145 Independence Loop, Lexington, Tennessee, 38351",
+    "lat": 35.7321513,
+    "lng": -88.57446689999999,
+    "locationId": "tyler",
+    "tags": [],
+    "photoCount": 0,
+    "createdAt": "2026-12-19T01:21:34.000Z",
+    "optedOut": false,
+    "highVolumeUntagged": true
+  },
+  {
+    "id": "119201237",
+    "companycamProjectId": "119201237",
+    "address": "112 Meadows Cove, Florence, Mississippi, 39073",
+    "lat": 32.1584203,
+    "lng": -90.1396348,
+    "locationId": "tyler",
+    "tags": [],
+    "photoCount": 0,
+    "createdAt": "2026-11-18T02:01:43.000Z",
+    "optedOut": false,
+    "highVolumeUntagged": true
+  },
+  {
+    "id": "119572379",
+    "companycamProjectId": "119572379",
+    "address": "710 Evergreen Dr, New Iberia, LA, 70563",
+    "lat": 30.0090053,
+    "lng": -91.7804551,
+    "locationId": "tyler",
+    "tags": [],
+    "photoCount": 0,
+    "createdAt": "2026-11-24T05:33:05.000Z",
+    "optedOut": false,
+    "highVolumeUntagged": true
   }
 ]
