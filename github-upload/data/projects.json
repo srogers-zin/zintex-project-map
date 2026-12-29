@@ -382149,5 +382149,17 @@
     "createdAt": "2026-11-24T05:33:05.000Z",
     "optedOut": false,
     "highVolumeUntagged": true
+  },
+  {
+    "id": "118885778",
+    "companycamProjectId": "118885778",
+    "address": "2617 Drew Perry Rd, Jefferson City, Missouri, 65109",
+    "lat": 38.5883555,
+    "lng": -92.22044919999999,
+    "locationId": "tyler",
+    "tags": [],
+    "photoCount": 1,
+    "createdAt": "2026-11-13T01:23:23.000Z",
+    "optedOut": false
   }
 ]
