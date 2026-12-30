@@ -372198,7 +372198,7 @@
     "lng": -84.20862009999999,
     "locationId": "tyler",
     "tags": [],
-    "photoCount": 0,
+    "photoCount": 1,
     "createdAt": "2026-11-09T01:30:39.000Z",
     "optedOut": false,
     "highVolumeUntagged": true
@@ -378263,7 +378263,7 @@
     "lng": -93.4724332,
     "locationId": "tyler",
     "tags": [],
-    "photoCount": 0,
+    "photoCount": 1,
     "createdAt": "2026-11-25T01:33:15.000Z",
     "optedOut": false,
     "highVolumeUntagged": true
@@ -382041,7 +382041,7 @@
     "lng": -93.6738542,
     "locationId": "tyler",
     "tags": [],
-    "photoCount": 0,
+    "photoCount": 1,
     "createdAt": "2026-12-21T14:58:34.000Z",
     "optedOut": false,
     "highVolumeUntagged": true
@@ -382132,7 +382132,7 @@
     "lng": -90.1396348,
     "locationId": "tyler",
     "tags": [],
-    "photoCount": 0,
+    "photoCount": 1,
     "createdAt": "2026-11-18T02:01:43.000Z",
     "optedOut": false,
     "highVolumeUntagged": true
@@ -382235,7 +382235,7 @@
     "lng": -90.35503000000001,
     "locationId": "tyler",
     "tags": [],
-    "photoCount": 0,
+    "photoCount": 1,
     "createdAt": "2026-12-09T06:01:35.000Z",
     "optedOut": false,
     "highVolumeUntagged": true
@@ -382402,7 +382402,7 @@
     "lng": -90.35503000000001,
     "locationId": "tyler",
     "tags": [],
-    "photoCount": 0,
+    "photoCount": 1,
     "createdAt": "2026-12-09T06:06:39.000Z",
     "optedOut": false,
     "highVolumeUntagged": true
@@ -382510,5 +382510,17 @@
     "createdAt": "2023-04-13T17:31:55.000Z",
     "optedOut": false,
     "highVolumeUntagged": true
+  },
+  {
+    "id": "120584309",
+    "companycamProjectId": "120584309",
+    "address": "2330 Libra Ln, Pensacola, Florida, 32534",
+    "lat": 30.56730989999999,
+    "lng": -87.28268899999999,
+    "locationId": "tyler",
+    "tags": [],
+    "photoCount": 1,
+    "createdAt": "2026-12-11T00:56:43.000Z",
+    "optedOut": false
   }
 ]
