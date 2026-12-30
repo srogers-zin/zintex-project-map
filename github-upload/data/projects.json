@@ -378782,7 +378782,7 @@
     "lng": -90.0066902,
     "locationId": "tyler",
     "tags": [],
-    "photoCount": 0,
+    "photoCount": 1,
     "createdAt": "2026-11-25T19:59:38.000Z",
     "optedOut": false,
     "highVolumeUntagged": true
@@ -381885,7 +381885,7 @@
     "lng": -89.84159149999999,
     "locationId": "tyler",
     "tags": [],
-    "photoCount": 0,
+    "photoCount": 1,
     "createdAt": "2026-11-14T01:10:15.000Z",
     "optedOut": false,
     "highVolumeUntagged": true
@@ -382304,5 +382304,17 @@
     "createdAt": "2026-03-04T02:39:45.000Z",
     "optedOut": false,
     "highVolumeUntagged": true
+  },
+  {
+    "id": "118879134",
+    "companycamProjectId": "118879134",
+    "address": "3207 Lord Murphy Trail, Tallahassee, FL, 32309",
+    "lat": 30.54621862283109,
+    "lng": -84.20036070048809,
+    "locationId": "tyler",
+    "tags": [],
+    "photoCount": 1,
+    "createdAt": "2026-11-12T22:33:18.000Z",
+    "optedOut": false
   }
 ]
