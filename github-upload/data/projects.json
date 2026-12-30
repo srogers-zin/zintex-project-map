@@ -382316,5 +382316,17 @@
     "photoCount": 1,
     "createdAt": "2026-11-12T22:33:18.000Z",
     "optedOut": false
+  },
+  {
+    "id": "119440436",
+    "companycamProjectId": "119440436",
+    "address": "2841 W 4th Ave, El Dorado, KS, 67042",
+    "lat": 37.8216853,
+    "lng": -96.895679,
+    "locationId": "wichita-falls",
+    "tags": [],
+    "photoCount": 1,
+    "createdAt": "2026-11-21T01:07:45.000Z",
+    "optedOut": false
   }
 ]
