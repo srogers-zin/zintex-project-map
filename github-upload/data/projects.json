@@ -382665,5 +382665,17 @@
     "createdAt": "2026-11-23T01:09:23.000Z",
     "optedOut": false,
     "highVolumeUntagged": true
+  },
+  {
+    "id": "118216766",
+    "companycamProjectId": "118216766",
+    "address": "1320 Steiner Rd, Weatherford, Oklahoma, 73096",
+    "lat": 35.5443646,
+    "lng": -98.69253309999999,
+    "locationId": "wichita-falls",
+    "tags": [],
+    "photoCount": 1,
+    "createdAt": "2026-11-04T02:31:49.000Z",
+    "optedOut": false
   }
 ]
