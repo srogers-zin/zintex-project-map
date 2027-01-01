@@ -378756,7 +378756,7 @@
     "lng": -89.8855888,
     "locationId": "tyler",
     "tags": [],
-    "photoCount": 0,
+    "photoCount": 3,
     "createdAt": "2026-11-23T01:09:08.000Z",
     "optedOut": false,
     "highVolumeUntagged": true
@@ -382676,6 +382676,18 @@
     "tags": [],
     "photoCount": 1,
     "createdAt": "2026-11-04T02:31:49.000Z",
+    "optedOut": false
+  },
+  {
+    "id": "120924067",
+    "companycamProjectId": "120924067",
+    "address": "1214 Coachlight Cv, Brandon, Mississippi, 39042",
+    "lat": 32.263161,
+    "lng": -89.9741573,
+    "locationId": "tyler",
+    "tags": [],
+    "photoCount": 1,
+    "createdAt": "2026-12-17T03:08:58.000Z",
     "optedOut": false
   }
 ]
